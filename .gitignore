@@ -1,0 +1,11 @@
+# Editor files
+*.swp
+*.swo
+*.bak
+*~
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
