@@ -40,7 +40,7 @@ chmod +x lxd-privesc.sh
 Run the script with an image file:
 
 ```bash
-chmod +x lxd-privesc.sh
+./lxd-privesc.sh -i image.tar.gz
 ```
 
 Help menu
